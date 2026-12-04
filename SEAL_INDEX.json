@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e413m-verified-memory-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e413m-verified-memory-2026-11-27/",
+   "decision_id": "fd_dbdecfa7a3f74f79b594f10e",
+   "ip_flagged": 0,
+   "merkle_root": "c18c545c2bf434daf70a82d6c349a3d33503c3d2aefe16e2b290530d2f2268f1",
+   "seal_label": "OMEGA-000000571",
+   "seal_number": 571,
+   "sealed_at": "2026-11-27T13:37:38Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e413m_offline.py: exit 0 \u00b7 30/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  }
+ }
+}
